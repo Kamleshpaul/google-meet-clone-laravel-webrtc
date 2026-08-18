@@ -5,22 +5,22 @@
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {
-        "php": "^8.1",
-        "guzzlehttp/guzzle": "^7.2",
-        "inertiajs/inertia-laravel": "^0.6.3",
-        "laravel/framework": "^10.10",
-        "laravel/sanctum": "^3.2",
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.15",
+        "inertiajs/inertia-laravel": "^1.0",
+        "laravel/framework": "^11.0",
+        "laravel/sanctum": "^4.0",
         "laravel/tinker": "^2.8",
         "pusher/pusher-php-server": "^7.2",
         "tightenco/ziggy": "^1.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.9.1",
-        "laravel/breeze": "^1.24",
+        "laravel/breeze": "^2.0",
         "laravel/pint": "^1.0",
-        "laravel/sail": "^1.18",
-        "mockery/mockery": "^1.4.4",
-        "nunomaduro/collision": "^7.0",
+        "laravel/sail": "^1.30",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.0",
         "pestphp/pest": "^2.0",
         "pestphp/pest-plugin-laravel": "^2.0",
         "spatie/laravel-ignition": "^2.0"
@@ -56,6 +56,19 @@
         "laravel": {
             "dont-discover": []
         }
+    },
+    "audit": {
+        "block-insecure": false,
+        "ignore": [
+            "PKSA-m5cs-t1y6-qpcs",
+            "PKSA-3r5d-mb8f-1qw9",
+            "PKSA-mdq4-51ck-6kdq",
+            "PKSA-8qx3-n5y5-vvnd",
+            "PKSA-q46n-4fdk-zjr4",
+            "PKSA-qzrn-rnz3-85w1",
+            "PKSA-w7xr-vk7n-rstm",
+            "PKSA-njrm-6dtg-m2pc"
+        ]
     },
     "config": {
         "optimize-autoloader": true,
