@@ -36,6 +36,7 @@ Route::middleware('auth')->group(function () {
         Route::get('dashboard',[DashboardController::class,'index'])->name('dashboard');
         Route::get('meeting/{id}',[DashboardController::class,'meeting'])->name('meeting');
         Route::post('handshake',[DashboardController::class,'handshake'])->name('handshake');
+        Route::post('meeting/{id}/message',[DashboardController::class,'message'])->name('meeting.message');
 
     });
 });
